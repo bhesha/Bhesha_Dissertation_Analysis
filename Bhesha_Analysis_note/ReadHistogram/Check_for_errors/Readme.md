@@ -15,16 +15,18 @@ An alternate version of One_Array_method.C, this script utilizes a vector loop m
 An extension of One_Vector_method.C, this script focuses on selected bins of histograms and outputs the results. However, it has a disadvantage in output naming convention, as detailed in the script comments.
 
 Histogram Integral,Error
-//h_2Pi1 integral: 88873 +/- 365
-//h_2Pi2 integral: 89602 +/- 368
-//h_2Pi3 integral: 87968 +/- 362
-//h_2Pi4 integral: 81786 +/- 348   So, It dosent give information about h_2Pi1 vector.
+
+h_2Pi1 integral: 88873 +/- 365
+h_2Pi2 integral: 89602 +/- 368
+h_2Pi3 integral: 87968 +/- 362
+h_2Pi4 integral: 81786 +/- 348    
+So, It dosent give information about h_2Pi1 vector.
 
 To overcome this issue I tried to make another script which can output 
 t_min,  t_max,    CL, Pmiss, Angle, Signal, error 
-//1, 1.2, 0.001, 0.3, 25, 90828, 377
-//1, 1.2, 0.001, 0.3, 22.5, 91575, 380
-//1, 1.2, 0.001, 0.3, 27.5, 89899, 374
+1, 1.2, 0.001, 0.3, 25, 90828, 377
+1, 1.2, 0.001, 0.3, 22.5, 91575, 380
+1, 1.2, 0.001, 0.3, 27.5, 89899, 374
 
 ## D) Using_Struct_Method.C
 
