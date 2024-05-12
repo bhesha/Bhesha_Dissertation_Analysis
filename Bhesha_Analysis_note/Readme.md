@@ -19,7 +19,7 @@ This project contains scripts for processing integrated yields from data and sim
         - Invariant Mass of PiPlusPiMinus: `mass_2pi_kin`
         - Scaling Factor: `accidweight`
         - Beam Energy: `beam_energy`
-        - Proton's Theta Angle: `Proton_meas_vertex`
+        - Proton's Theta Angle: `Proton_kin_Theta `
         - Measured Vertex of the Proton: `Proton_meas_vertex`
         - `t_min`: Mandelstam variable (-).
         - Missing Momentum: `Pmiss_kinfit_cut`
@@ -31,6 +31,15 @@ This project contains scripts for processing integrated yields from data and sim
     - **Data Filling:** Fill invariant mass as a function of `t_min`.
     - **Range of `t_min`:**
         - (1.0–1.2),  (1.2–1.4),  (1.4–1.8),  (1.8–2.6),  (2.6–3.4),  and (3.4–4.6).
+        - 
+| t_min | t_max |Proton angle |
+|-------|-------|-------------|
+| 1     | 1.2   |> 25 degree |
+| 1.2   | 1.4   |> 25 degree  |
+| 1.4   | 1.8   |> 25 degree  |
+| 1.8   | 2.6   |> 25 degree  |
+| 2.6   | 3.4   |> 25 degree  |
+| 3.4   | 4.6   |> 20 degree  |
     
     ### Systematic Study
     - For the systematic study, apply a 10% cut on confidence level, missing momentum, and proton's theta.
