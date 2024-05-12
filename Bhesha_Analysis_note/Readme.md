@@ -29,21 +29,31 @@ This project contains scripts for processing integrated yields from data and sim
         - **Confidence Level:** Greater than 0.001.
         - **Beam Energy:** Greater than 6.5 GeV.
     - **Data Filling:** Fill invariant mass as a function of `t_min`.
-    - **Range of `t_min`:**
-        -           
-                | t_min | t_max |Proton angle |
-                |-------|-------|-------------|
-                | 1     | 1.2   |> 25 degree |
-                | 1.2   | 1.4   |> 25 degree  |
-                | 1.4   | 1.8   |> 25 degree  |
-                | 1.8   | 2.6   |> 25 degree  |
-                | 2.6   | 3.4   |> 25 degree  |
-                | 3.4   | 4.6   |> 20 degree  |
+          
+            
+- **Range of `t_min`:**
+    | t_min | t_max | Proton angle |
+    |-------|-------|--------------|
+    | 1     | 1.2   | > 25 degree  |
+    | 1.2   | 1.4   | > 25 degree  |
+    | 1.4   | 1.8   | > 25 degree  |
+    | 1.8   | 2.6   | > 25 degree  |
+    | 2.6   | 3.4   | > 25 degree  |
+    | 3.4   | 4.6   | > **20 degree**  |
+
+- **Systematic Study:**
+    For the systematic study, apply a 10% cut on confidence level, missing momentum, and proton's theta.
+    Note that in the last t-bin (3.4–4.6), an angle cut greater than 20 is applied. For other bins, the angle cut is 25.
     
-     **Systematic Study:**
-    - For the systematic study, apply a 10% cut on confidence level, missing momentum, and proton's theta.
-    - Note that in the last t-bin (3.4–4.6), an angle cut greater than 20 is applied. For other bins, the angle cut is 25.
-    - The scripts use a fixed range of `t_bin` and vary cuts on confidence level, missing momentum, and proton theta cut. The cuts for vertex and beam energy remain consistent across all bins.
+    | t_min | t_max | Proton angle | Confidence level | Missing Momentum |
+    |-------|-------|--------------|------------------|------------------|
+    | 1.0   | 1.2   |> (**25**, 27.5, 22.5) degree | > (**0.001**, 0.0011, 0.0009)  | < (**300**, 270, 330) MeV |
+    | 1.2   | 1.4   |> (**25**, 27.5, 22.5) degree | > (**0.001**, 0.0011, 0.0009) | < (**300**, 270, 330) MeV |
+    | 1.4   | 1.8   |> (**25**, 27.5, 22.5) degree | > (**0.001**, 0.0011, 0.0009)  | < (**300**, 270, 330) MeV |
+    | 1.8   | 2.6   |> (**25**, 27.5, 22.5) degree | > (**0.001**, 0.0011, 0.0009)  | < (**300**, 270, 330) MeV |
+    | 2.6   | 3.4   |> (**25**, 27.5, 22.5) degree | > (**0.001**, 0.0011, 0.0009) | < (**300**, 270, 330) MeV |
+    | 3.4   | 4.6   |> (**20**, 27.5, 22.5) degree | > (**0.001**, 0.0011, 0.0009) | < (**300**, 270, 330) MeV |
+
     
     **Target Selection:**
     - We have three targets: helium, deuterium, and carbon.
