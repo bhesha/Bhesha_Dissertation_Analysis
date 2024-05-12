@@ -63,5 +63,5 @@ This project contains scripts for processing integrated yields from data and sim
         ```
     - Similarly, `Write_Sim_histogram.C` works for the simulation. The only extra cuts included are the trigger cuts.
   
-
-
+     **Next Step:**
+    - Save the output root files and follow the next folder `ReadHistogram`
