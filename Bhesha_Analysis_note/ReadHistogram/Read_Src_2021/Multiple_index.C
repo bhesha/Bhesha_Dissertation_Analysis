@@ -45,7 +45,9 @@ void Multiple_index(){
     //c1->Divide(6,5);
 
     // Iterate over the indices of the vectors
-for (size_t t_index = 4; t_index < t_min_vector.size(); t_index++) {
+for (size_t t_index = 0; t_index < t_min_vector.size(); t_index++) { // All bins of t_min
+//for (size_t t_index = 0; t_index < 4; t_index++) { //first 4 bins
+//for (size_t t_index = 4; t_index < t_min_vector.size(); t_index++) { //last 2 bins
     for (size_t i = 0; i < kinfit_CL_variations.size(); i++) {
         for (size_t j = 0; j < Pmiss_kinfit_variations.size(); j++) {
             for (size_t k = 0; k < Proton_kin_Theta_lowt.size(); k++) {
