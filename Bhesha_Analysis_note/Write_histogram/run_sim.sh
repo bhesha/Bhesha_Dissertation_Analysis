@@ -3,7 +3,7 @@
 DEUTERIUM_SIM="Sim_D2_Flat.root"
 OUTPUT_SIM="Deuterium_sim_root"
 echo "Openinng :${DEUTERIUM_SIM} and writing output to ${OUTPUT_SIM}"
-root -l -b -q 'MethodSystematic.C("'$DEUTERIUM_SIM'","'$OUTPUT_SIM'")'
+root -l -b -q 'Write_data_histogram.C("'$DEUTERIUM_SIM'","'$OUTPUT_SIM'")'
 
 HELIUM="Sim_He4_Flat.root"
 OUTPUT="Helium_sim.root" 
