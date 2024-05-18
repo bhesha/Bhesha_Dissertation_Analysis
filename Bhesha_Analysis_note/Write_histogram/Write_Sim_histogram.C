@@ -16,7 +16,7 @@ void MethodSystematic_sim(std::string filename, std::string output_filename) {
     return;
   }
   std::vector<Double_t> kinfit_CL_variations = {0.001,0.0011, 0.0009};
-  std::vector<Double_t> Pmiss_kinfit_variations = {0.300, 0.270, 0.330};
+  std::vector<Double_t> Pmiss_kinfit_variations = {0.300, 0.290, 0.310};
   std::vector<Double_t> Proton_kin_Theta_variations_lowt = {25,22.5,27.5};
   std::vector<Double_t> Proton_kin_Theta_variations_hight = {20,18,22};
   std::vector<Double_t> t_min = {1.0, 1.2, 1.4, 1.8, 2.6, 3.4};
