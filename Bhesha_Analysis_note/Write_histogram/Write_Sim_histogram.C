@@ -2,7 +2,7 @@
 void MethodSystematic_sim(std::string filename, std::string output_filename) {
   gStyle->SetOptFit(11111111);
   TString data_dir = "/w/halld-scshelf2101/halld2/home/bhesha/Analysis2/DSelector/Data_analysis/Ifarm_root_file/Flat_root_file/";
-  TString root_file_name();// = "Sim_C12_Flat.root";
+  TString root_file_name(filename);// = "Sim_C12_Flat.root";
   TFile* file = get_file(data_dir + root_file_name);
   if (!file || file->IsZombie()) {
     std::cerr << "Error opening file: " << data_dir + root_file_name << std::endl;
