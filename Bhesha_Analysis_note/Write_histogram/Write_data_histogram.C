@@ -60,7 +60,7 @@ void Write_data_histogram(std::string filename, std::string output_filename) {
 	// Process the first five t-ranges using lower Proton_kin_Theta variations
 	for (int i = 0; i < 5; ++i) {
 	  for (Double_t Proton_kin_Theta_cut : Proton_kin_Theta_variations_lowt) {
-	    Bool_t Pminus_cut = beam_energy > 6.5 && kinfit_CL > kinfit_CL_cut && (Proton_meas_vertex > 52) && (Proton_meas_vertex < 78) && (Pmiss_kinfit <= Pmiss_kinfit_cut) && (Proton_kin_Theta > Proton_kin_Theta_cut);
+	    Bool_t Pminus_cut = (extraE < 0.1) && beam_energy > 6.5 && kinfit_CL > kinfit_CL_cut && (Proton_meas_vertex > 52) && (Proton_meas_vertex < 78) && (Pmiss_kinfit <= Pmiss_kinfit_cut) && (Proton_kin_Theta > Proton_kin_Theta_cut);
 	    Bool_t t_within_range = (fabs(Minus_t_kin) > t_min[i]) && (fabs(Minus_t_kin) <= t_max[i]);
 	    if (Pminus_cut && t_within_range) {
 	      // Construct the histogram name
@@ -77,7 +77,7 @@ void Write_data_histogram(std::string filename, std::string output_filename) {
 	// Process the last t-range using higher Proton_kin_Theta variations
 	for (Double_t Proton_kin_Theta_cut : Proton_kin_Theta_variations_hight) {
 	  int i = 5; // Index for the last t-range
-	  Bool_t Pminus_cut =beam_energy >6.5 && kinfit_CL > kinfit_CL_cut && (Proton_meas_vertex > 52) && (Proton_meas_vertex < 78) && (Pmiss_kinfit <= Pmiss_kinfit_cut) && (Proton_kin_Theta > Proton_kin_Theta_cut);
+	  Bool_t Pminus_cut = (extraE < 0.1) && beam_energy >6.5 && kinfit_CL > kinfit_CL_cut && (Proton_meas_vertex > 52) && (Proton_meas_vertex < 78) && (Pmiss_kinfit <= Pmiss_kinfit_cut) && (Proton_kin_Theta > Proton_kin_Theta_cut);
 	  Bool_t t_within_range = (fabs(Minus_t_kin) > t_min[i]) && (fabs(Minus_t_kin) <= t_max[i]);
           
 	  // Construct the histogram name
